@@ -1,0 +1,12 @@
+{
+  "name": "sps-staging",
+  "version": "1.0.0",
+  "description": "Super Power Studios staging environment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
